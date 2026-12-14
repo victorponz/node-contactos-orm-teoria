@@ -1,0 +1,15 @@
+baseURL = 'https://victorponz.github.io/node-contactos-orm-teoria/'
+languageCode = 'en-us'
+title = 'Symfony - Aplicación de contactos paso a paso'
+theme = 'victor'
+enableGitInfo = true
+linenos = true
+pygmentsCodeFences = true
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true
+
+[params]
+  GitHubURL = 'https://github.com/victorponz/node-contactos-orm-teoria'
+  baseDir = 'node-contactos-orm-teoria'
+  subtitle= 'Aprende los conceptos básicos de Node y Express mediante una aplicación sencilla de contactos'
