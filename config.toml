@@ -1,6 +1,6 @@
 baseURL = 'https://victorponz.github.io/node-contactos-orm-teoria/'
 languageCode = 'en-us'
-title = 'Symfony - Aplicación de contactos paso a paso'
+title = 'Node - Express - Aplicación de contactos paso a paso'
 theme = 'victor'
 enableGitInfo = true
 linenos = true
